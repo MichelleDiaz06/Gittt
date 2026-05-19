@@ -15,7 +15,7 @@ Requisitos:
 - Node.js 20 o superior.
 - npm.
 
-Pasos:
+**Pasos:
 
 ~~~bash
 git clone https://github.com/MichelleDiaz06/Gittt.git
