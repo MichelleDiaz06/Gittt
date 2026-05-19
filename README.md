@@ -28,7 +28,6 @@ npm install
 ---
 
 ## Uso
-
 ### Levantar el servidor local
 
 Ejecuta el siguiente comando:
@@ -43,7 +42,41 @@ Si todo funciona correctamente, el servidor iniciará en:
 http://localhost:3000
 ```
 
----
+### Probar el endpoint GET /api/estado
+
+Puedes probar el endpoint desde el navegador o usando `curl`.
+
+#### Opción 1: Navegador
+
+Abre la siguiente URL:
+
+```text
+http://localhost:3000/api/estado
+```
+
+#### Opción 2: Terminal con curl
+
+```bash
+curl http://localhost:3000/api/estado
+```
+
+### Respuesta esperada del endpoint
+
+El endpoint devuelve una respuesta JSON similar a esta:
+
+```json
+{
+  "ok": true,
+  "mensaje": "API de practica Git Flow funcionando",
+  "version": "1.0.0"
+}
+```
+
+Descripción:
+
+- `ok`: indica si la API está funcionando correctamente.
+- `mensaje`: mensaje descriptivo del estado de la API.
+- `version`: versión actual del proyecto.
 
 ### Probar el endpoint GET /api/estado
 
